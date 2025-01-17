@@ -4,3 +4,4 @@ Welcome to the imagehome wiki!
 ![Kulike Kakou](https://github.com/user-attachments/assets/24fc0de2-9a2d-4af9-83b0-bf79be52f00c)
 ![Rogue Warlock](https://github.com/user-attachments/assets/9250bf0f-bb0a-4d43-9dca-5a2167edfe63)
 ![shatter](https://github.com/user-attachments/assets/9abc34dd-eb78-4d51-b7a1-410414c43ff6)
+![IMG_6342](https://github.com/user-attachments/assets/5eab78a2-71f8-4d7e-aef4-784eabd5c265)
